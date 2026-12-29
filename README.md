@@ -21,6 +21,14 @@ error typst.spillover p3 [-] Slide occupies 2 pages; expected at most 1 | An ove
 
 ## Install
 
+The easiest way is to let your coding agent do it. Paste this:
+
+```text
+Read https://github.com/jas-ho/deck-lint and walk me through the setup. Check what I already have, ask how I build my slides and whether you should check them yourself from now on, and set it up for that. Show me any change to my settings or agent instructions before you make it, and finish with a small test on one of my decks, or on docs/demo.typ from the repo if I have Typst.
+```
+
+Or do it by hand.
+
 Requirements: Python 3.11+ and [uv](https://docs.astral.sh/uv/). Typst 0.15.1+ on `PATH` only for `--typ` mode.
 
 ```sh
